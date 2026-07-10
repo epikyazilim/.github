@@ -1,17 +1,27 @@
 # 👋 Welcome to Epik Yazılım
 
-We build SEO-first software solutions for businesses.
+**SEO-Driven Software Development Company**
 
-## 🚀 Services
+We build high-performance digital solutions that help businesses grow faster.
 
-- Custom Software Development
-- Laravel Development
-- CRM Systems
-- SEO CMS
-- E-Commerce
-- AI Solutions
+🌍 Website: https://epikyazilim.com
 
-## 💻 Technologies
+---
+
+# 🚀 What We Build
+
+- 🌐 Corporate Websites
+- 🛒 E-Commerce Platforms
+- 🧩 Custom Software
+- 📊 CRM Systems
+- ⚙️ Business Automation
+- 🤖 AI Integrations
+- 🔍 SEO-Focused CMS
+- 📱 Responsive Web Applications
+
+---
+
+# 💻 Technologies
 
 - Laravel
 - PHP
@@ -19,9 +29,89 @@ We build SEO-first software solutions for businesses.
 - JavaScript
 - HTML5
 - CSS3
+- Bootstrap
+- REST API
 
-🌍 Website
+---
+
+# 🚀 Our Products
+
+## Epik CMS
+
+SEO-first Content Management System
+
+Features
+
+- Automated Internal Linking
+- AI Content Assistant
+- Schema.org Support
+- Sitemap Generator
+- Robots.txt Manager
+- Open Graph Generator
+- FAQ Builder
+- Breadcrumb Schema
+- Advanced SEO Management
+
+---
+
+## Epik CRM
+
+Business Management Platform
+
+Modules
+
+- Customer Management
+- Finance
+- Contracts
+- Offers
+- Tasks
+- Reports
+- WhatsApp Integration
+
+---
+
+## Industries We Serve
+
+- Healthcare
+- Logistics
+- Manufacturing
+- E-Commerce
+- Education
+- Corporate Businesses
+- Service Companies
+
+---
+
+# 📈 Our Focus
+
+✔ Performance
+
+✔ SEO
+
+✔ Security
+
+✔ Scalability
+
+✔ User Experience
+
+✔ Automation
+
+---
+
+# 🌍 Connect
+
+Website
 
 https://epikyazilim.com
 
-📍 Mersin, Türkiye
+LinkedIn
+
+https://www.linkedin.com/company/epikyazilim
+
+Instagram
+
+https://instagram.com/mersinepikyazilim
+
+Email
+
+info@epikyazilim.com
